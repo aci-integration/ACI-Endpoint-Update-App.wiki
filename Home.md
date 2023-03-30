@@ -12,3 +12,6 @@ The App was made public on 11/01/2022.
 1. Resolved CSCwe47470: IP mappings of a referenced dynamic object remains zero.
 2. Removed deprecated CLI command "forward-reference" on ASA version 9.18 or later.
 3. Enhancement: Push L3Out ExtEPGs as dynamic objects on FMC.
+
+03/29/2023
+Resolved CSCwe84806: Host mistakenly identified as EPG/ESG in a corner case.
